@@ -1,0 +1,31 @@
+{
+  "name": "gemini-plugin-cc",
+  "owner": {
+    "name": "Masashi Misawa"
+  },
+  "metadata": {
+    "description": "Use Gemini from Claude Code through the Antigravity CLI (agy): peer consultation and review, Japanese rewriting, image generation.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "gemini",
+      "source": "./",
+      "description": "Call Gemini (via the Antigravity CLI `agy`) from Claude Code: read-only peer consultation and code/diff review, Japanese prose rewriting with fidelity checks, and image generation.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Masashi Misawa"
+      },
+      "keywords": [
+        "gemini",
+        "antigravity",
+        "agy",
+        "peer-review",
+        "second-opinion",
+        "rewrite",
+        "japanese",
+        "image-generation"
+      ]
+    }
+  ]
+}

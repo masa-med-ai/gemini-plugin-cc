@@ -1,0 +1,21 @@
+{
+  "name": "gemini",
+  "version": "0.1.0",
+  "description": "Call Gemini (via the Antigravity CLI `agy`) from Claude Code: read-only peer consultation and code/diff review, Japanese prose rewriting with fidelity checks, and image generation.",
+  "author": {
+    "name": "Masashi Misawa"
+  },
+  "homepage": "https://github.com/masa-med-ai/gemini-plugin-cc",
+  "repository": "https://github.com/masa-med-ai/gemini-plugin-cc",
+  "license": "MIT",
+  "keywords": [
+    "gemini",
+    "antigravity",
+    "agy",
+    "peer-review",
+    "second-opinion",
+    "rewrite",
+    "japanese",
+    "image-generation"
+  ]
+}
